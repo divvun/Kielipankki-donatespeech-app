@@ -1,0 +1,41 @@
+Last ned Jietnašiella – del din historie, form morgendagens samiske tjenester.
+
+Bidra til å bygge bedre samisk språkteknologi ved å bidra med korte, sikre taleopptak. Jietnašiella (Jietnasiella) er en gratis app med åpen kildekode laget av Divvun-gruppen ved UiT – Norges arktiske universitet i samarbeid med nordiske allmennkringkastere (inkludert Yle Sápmi). Appen samler inn samisk taledata for å forbedre talegjenkjenning, stemmeaktiverte tjenester (for eksempel helsetjenester på morsmålet ditt) og andre AI-verktøy som forstår og betjener samisktalende.
+
+HVORFOR DIN STEMME ER VIKTIG
+• Opptak fra mange talere, aldre og dialekter gjør fremtidige tjenester nøyaktige og inkluderende.
+• Hvert utvalg – et minne, en fiskehistorie, en naturbeskrivelse eller hverdagsprat – bidrar til å bevare og styrke samiske språk for fremtidige generasjoner.
+
+• Prosjektet tar sikte på å samle inn 5000 taleprøver fra voksne samisktalende.
+
+HVILKE SPRÅK
+• Nordsamisk, sørsamisk, lulesamisk, enaresamisk, skoltesamisk, umesamisk og pitesamisk.
+• Enare- og skoltesamisk er et spesielt fokus i Finland.
+
+HVEM KAN DELTA
+Samisktalende voksne i alderen 18 år og eldre. Vi ønsker velkommen talere på alle flytnivåer og dialekter for å sikre bred representasjon.
+
+SLIK FUNGERER DET
+• Åpne appen og velg et tema (fiske, natur, barndomsminner, hverdagsprat osv.).
+• Spill inn et kort taleeksempel.
+• Opptakene dine lagres sikkert på prosjektserveren og brukes til å trene talegjenkjenning og annen språkteknologi.
+
+PERSONVERN, ETIKK OG DATASIKKERHET
+• Ingen konto, navn eller e-postadresse kreves – opptak er kun knyttet til en tilfeldig generert anonym ID som er lagret på enheten din.
+• Ingen sporing, analyse, reklame eller informasjonskapsler.
+• Opptak lastes opp via HTTPS og lagres sikkert i Microsoft Azure (EU/EØS-regionen) med begrenset tilgang for ansatte.
+
+• Du kan når som helst be om sletting av alle dataene dine: finn klient-ID-en din i appens personvernseksjon og send en e-post til feedback@divvun.no.
+
+• UiT – Norges arktiske universitet er behandlingsansvarlig og håndterer alle data i tråd med gjeldende etiske og juridiske garantier.
+
+PARTNERE OG KAMPANJE
+• Bygget av Divvun (UiT – Norges arktiske universitet) med støtte fra nordiske allmennkringkastere, inkludert Yle Sápmi og SVT.
+
+• Kampanjen «Fortell en fremtid for språket» oppfordrer samisktalende til å bidra og øker synligheten i Sverige, Norge og Finland.
+
+BLI INVOLVERT – LITEN HANDLING, STOR INNVIRKNING
+Det tar bare noen få minutter å bidra, men det bidrar til å skape bedre tilgang til tjenester på samisk og styrker språkteknologien for fremtidige generasjoner. Last ned Jietnašiella og doner din stemme til en levende ressurs for lokalsamfunnet ditt.
+
+SPØRSMÅL ELLER MER INFORMASJON
+Appen og prosjektet er åpen kildekode og gratis. For detaljer om databruk, etikk og prosjektpartnere, se prosjektinformasjonen i appen eller kontakt UiT – Norges arktiske universitet (Divvun).
