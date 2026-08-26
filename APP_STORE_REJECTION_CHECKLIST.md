@@ -135,11 +135,27 @@ each separately:
 - [ ] `TermsAcceptBody` is a verbatim copy of the Finnish text in `sms.ftl`
       (translation bug, not blank) — worth fixing whenever the Sámi
       translation pass happens (see item 4).
-- [ ] New keys needing translation into the 7 real Sámi locales (currently
-      only in `en.ftl`/`nb.ftl` as master drafts): `TermsSharingTitle`,
-      `TermsSharingBody`, `TermsDeletionTitle`, `TermsDeletionBody`,
-      `RecordingConsentTitle`, `RecordingConsentBody`,
-      `RecordingConsentAllow`, `RecordingConsentDecline`.
+- [x] Draft translations of the new/changed keys (`TermsRightsTitle`/`Body`,
+      `TermsSharingTitle`/`Body`, `TermsDeletionTitle`/`Body`,
+      `RecordingConsent*`) added to all 7 real locales — machine-assisted,
+      explicitly **not** production quality, meant as a starting point for
+      real translators. Confidence varies a lot by language: reasonable for
+      `se`/`smj` (existing correct text to build from), lower for
+      `sma`/`sju`/`smn`, very low for `sje` (almost nothing existing,
+      adapted from `smj`). All verified to parse via
+      `scripts/check-ftl-coverage.js` — flag every one of these for native
+      review before shipping, `sje` especially.
+- [ ] **`sms.ftl` is not actually in Skolt Sámi.** Discovered while doing
+      the above: the file is almost entirely Finnish, with some raw English
+      strings shipping as-is (e.g. `DetailsRecordingsCancel = "Cancel"`,
+      `DetailsRecordingsPlay = "Play"`). This is a pre-existing issue, much
+      bigger than this branch's scope — a real Skolt Sámi speaker currently
+      gets a broken mix of Finnish and English throughout the app, not
+      their own language. Left the new keys as English text prefixed
+      `[NEEDS TRANSLATION]` rather than fabricating Skolt Sámi with no real
+      basis for it. Worth deciding whether to pull `sms` from
+      `SUPPORTED_LANGUAGES` until it's properly translated, since offering
+      it today may be worse than not offering it at all.
 - [ ] `TermsGeneralTitle`/`Body`/`Link`/`Url` and `TermsOwnershipTitle`/
       `Body1` are now unused in every locale (not just en/nb) — the
       component no longer references them. Harmless to leave, but worth
