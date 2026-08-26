@@ -156,11 +156,10 @@ each separately:
       basis for it. Worth deciding whether to pull `sms` from
       `SUPPORTED_LANGUAGES` until it's properly translated, since offering
       it today may be worse than not offering it at all.
-- [ ] `TermsGeneralTitle`/`Body`/`Link`/`Url` and `TermsOwnershipTitle`/
-      `Body1` are now unused in every locale (not just en/nb) — the
-      component no longer references them. Harmless to leave, but worth
-      deleting during the translation cleanup pass to avoid confusing
-      future translators with dead keys.
+- [x] `TermsGeneralTitle`/`Body`/`Link`/`Url` and `TermsOwnershipTitle`/
+      `Body1` removed from every locale file (including the unreachable
+      `fi`/`sv`) — confirmed no file still references them and all locales
+      still parse cleanly via `scripts/check-ftl-coverage.js`.
 
 ### 4. Fix broken/missing legal content in the app (in progress)
 
